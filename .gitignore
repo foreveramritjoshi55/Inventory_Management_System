@@ -1,0 +1,10 @@
+# Local compiler outputs
+/main
+/manutrack
+/main.exe
+/manutrack.exe
+*.o
+*.obj
+
+# Local runtime data from previous versions
+/inventory.txt
