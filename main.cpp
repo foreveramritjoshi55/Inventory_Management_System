@@ -172,8 +172,8 @@ int main() {
 
     cout << left << setw(10) << "ID" << setw(static_cast<int>(nameWidth)) << "Product"
          << setw(static_cast<int>(categoryWidth)) << "Category" << right << setw(10) << "Quantity"
-         << setw(15) << "Unit Price" << setw(18) << "Stock Value" << '\n';
-    const size_t reportWidth = 53 + nameWidth + categoryWidth;
+         << setw(16) << "Unit Price" << setw(18) << "Stock Value" << '\n';
+    const size_t reportWidth = 54 + nameWidth + categoryWidth;
     cout << string(reportWidth, '-') << '\n';
 
     for (int i = 0; i < productCount; ++i) {
@@ -183,8 +183,8 @@ int main() {
              << setw(static_cast<int>(nameWidth)) << product.name
              << setw(static_cast<int>(categoryWidth)) << product.category
              << right << setw(10) << product.quantity
-             << '$' << setw(14) << fixed << setprecision(2) << product.unitPrice
-             << '$' << setw(17) << productValue << '\n';
+             << " $" << setw(14) << fixed << setprecision(2) << product.unitPrice
+             << " $" << setw(16) << productValue << '\n';
     }
 
     cout << string(reportWidth, '-') << '\n';
